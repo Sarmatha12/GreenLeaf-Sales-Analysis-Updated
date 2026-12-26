@@ -10,7 +10,7 @@ Aspiring **Data Scientist | Data Analyst** building practical projects using Exc
 ## Projects
 | Project | Tools | What it shows |
 |---|---|---|
-| [GreenLeaf distributor analytics](link) | Excel | Data cleaning, lookups, pivots, dashboard |
+| [[GreenLeaf Sales Performance Analysis](./Dashboard/)](link) | Excel | Data cleaning, lookups, pivots, dashboard |
 | more coming every module | | |
 
 ## Skills
